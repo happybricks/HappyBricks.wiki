@@ -16,6 +16,7 @@
 
 [Bags - Build Overview](https://firstinspiresst01.blob.core.windows.net/fll/2020/mission-models/non-verbal/45809_Prepack_Overview_NonVerbal_19August2019.pdf)
 
+[Build Instructions](http://www.firstlegoleague.org/missionmodelbuildinginstructions)
 
 
 
