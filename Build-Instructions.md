@@ -3,3 +3,9 @@
 [Table Build Instructions](https://www.firstinspires.org/resource-library/fll/table-building-instructions)
 
 [Table Shape Overview](https://firstinspiresst01.blob.core.windows.net/fll/2020/city-shaper-table-overview.pdf)
+
+[All Parts and Count](https://firstinspiresst01.blob.core.windows.net/fll/2020/mission-models/non-verbal/45809_EOP_NonVerbal_19August2019.pdf)
+
+[Model Overview](https://firstinspiresst01.blob.core.windows.net/fll/2020/mission-models/non-verbal/45809_Model_Overview_NonVerbal_19August2019.pdf)
+
+[Overview](https://firstinspiresst01.blob.core.windows.net/fll/2020/mission-models/non-verbal/45809_Prepack_Overview_NonVerbal_19August2019.pdf)
