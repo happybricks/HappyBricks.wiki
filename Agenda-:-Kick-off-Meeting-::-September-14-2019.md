@@ -12,8 +12,9 @@
 
 [Crane Mission: FLL CITY SHAPER 2019 - FIRST LEGO League](https://www.youtube.com/watch?v=YSDHOdwtY-o)
 
-Build Instructions:
+## Build Instructions:
 
+[Bags - Build Overview](https://firstinspiresst01.blob.core.windows.net/fll/2020/mission-models/non-verbal/45809_Prepack_Overview_NonVerbal_19August2019.pdf)
 
 
 
