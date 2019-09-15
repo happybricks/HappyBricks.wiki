@@ -1,4 +1,5 @@
-# Kickoff (YAY!!!)
+# Kickoff
+
 
 
 ## Introduction (Sangeet & Santy)
