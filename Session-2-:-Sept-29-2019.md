@@ -19,5 +19,6 @@
 * Aditi
 * Manit
 
-Group 1 : EV3 Robot Lesson 1
-Group 2 : Project Spark 1
+Tasks for the session
+* EV3 Robot Lesson 1
+* Project Spark 1
