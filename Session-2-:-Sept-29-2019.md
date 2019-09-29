@@ -1,4 +1,3 @@
-# Session 2
 
 ## Watch Mission Video example 
 
@@ -19,6 +18,6 @@
 * Aditi
 * Manit
 
-Tasks for the session
+## Tasks for the session
 * EV3 Robot Lesson 1
 * Project Spark 1
