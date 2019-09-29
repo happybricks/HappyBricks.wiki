@@ -9,14 +9,15 @@
 ## Split team into 2 Groups
 
 ## GROUP 1
+* Reya
+* Aditi
+* Manit
+
+## GROUP 2
 * Jia
 * Akshata
 * Shubh
 
-## GROUP 2 
-* Reya
-* Aditi
-* Manit
 
 ## Tasks for the session
 * EV3 Robot Lesson 1
