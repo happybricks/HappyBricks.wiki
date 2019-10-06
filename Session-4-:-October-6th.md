@@ -4,7 +4,7 @@
 * Manit
 
 The group found a problem with the way the robot is wired. Corrected it and rebuilding the robot. 
-Trying out a few sample programs to get familiar with the programming. 
+Trying out a few sample programs to get familiar with the programming. They explored a few of the programming blocks and how they make the tank move.
 
 ## GROUP 2 ()
 * Jia 
