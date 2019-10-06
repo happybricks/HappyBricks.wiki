@@ -1,4 +1,4 @@
-## GROUP 1 (ROBOT BUILD)
+## GROUP 1 (Straight Move, Robot build and programming test)
 * Reya
 * Aditi
 * Manit
