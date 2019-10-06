@@ -13,3 +13,5 @@ Trying out a few sample programs to get familiar with the programming. They expl
 * Akshata
 * Shubh
 Group 2 finished task2 on page 18 of the team meeting guide. They finished ahead of time and moved on to task2 page 22 of the team meeting guide. 
+
+Santy : Update the firmaware on the brick
