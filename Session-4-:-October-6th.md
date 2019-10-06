@@ -1,4 +1,7 @@
 ## GROUP 1 (Straight Move, Robot build and programming test)
+
+### Lesson 2 
+
 * Reya
 * Aditi
 * Manit
@@ -9,6 +12,9 @@ Trying out a few sample programs to get familiar with the programming. They expl
 
 
 ## GROUP 2
+
+### Session 3, lesson 2
+
 * Jia 
 * Akshata
 * Shubh
