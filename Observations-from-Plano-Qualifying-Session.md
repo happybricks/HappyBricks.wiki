@@ -15,3 +15,4 @@ Found this in google groups:
 - Robots can do more than one Mission at a time.
 - Line followers FTW! If you shade it from external light influence, it will work better. 
 - Leave game pieces at the table! Had to chase down a couple of teams who walked off with stuff. 
+- - Make sure your robot gets all the way in Home before touching it! The actionable word is "Completely", so you may want it to turn 90 degrees if it's long. 
