@@ -1,5 +1,6 @@
-Launch: EVERYTHING must be inside the quarter-circle launch zone. robot, attachments, any jigs you will leave behind, mission models, etc. Limit is 12" high. If you launch outside the Launch area then the run does not score anything and any models are not reset. 
+Found this in google groups:
 
+- Launch: EVERYTHING must be inside the quarter-circle launch zone. robot, attachments, any jigs you will leave behind, mission models, etc. Limit is 12" high. If you launch outside the Launch area then the run does not score anything and any models are not reset. 
 - Make sure your robot is powered on and ready to go before you get to the tables
 - bring your programming laptop 
 - Recovery: The robot must make it Completely into Home NOT Launch
