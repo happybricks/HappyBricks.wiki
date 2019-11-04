@@ -1,0 +1,1 @@
+https://github.com/happybricks/HappyBricks/blob/master/Event%20Guide%20for%20Teams%20NTX%20updates.pdf
